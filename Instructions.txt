@@ -1,0 +1,15 @@
+\Note - {path_to_folder} is the actual path of the folder, for example "C:\Users\asus\Downloads\Pedestrian Detection using CNN"
+
+1) cd {path_to_folder}
+
+2) python -m venv venv
+
+3) ./venv/Scripts/activate
+
+4) python -m pip install opencv-python (only once)
+
+5) python -m main
+
+6) deactivate
+
+Note - In order to run the same file again after deactivating, re-run the commands from 3rd.
